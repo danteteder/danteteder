@@ -1,6 +1,6 @@
 <a href="https://www.danteteder.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danteteder/danteteder/main/art/name-dark.svg"><img src="https://raw.githubusercontent.com/danteteder/danteteder/main/art/name-light.svg" alt="Dante Teder" width="100%"></picture></a>
 
-### I architect systems built to outlast us.
+### I architect systems built to outlast us. Build with me. Leave a legacy.
 
 Software engineer in Tallinn and the founder of [Nordspike](https://nordspike.com). Backed by:
 
@@ -22,4 +22,4 @@ Most of my work ships privately, so there is little of it here. In my own time I
 
 [danteteder.com](https://www.danteteder.com) &nbsp; [CV](https://www.danteteder.com/cv) &nbsp; [LinkedIn](https://www.linkedin.com/in/dante-teder/) &nbsp; [Instagram](https://www.instagram.com/dantehaarang/) &nbsp; [Book 30 minutes](https://calendly.com/danteteder/30min)
 
-**Build with me. Leave a legacy.**
+
