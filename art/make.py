@@ -35,7 +35,7 @@ def name(theme):
     for wave in (600, 1200): css.append(f"@keyframes k{wave}{{to{{transform:translateX(-{wave}px)}}}}.s{wave}{{animation:k{wave} 20s linear infinite}}")
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="Dante Teder"><style>{"".join(css)}{STILL}</style><clipPath id="n"><path d="{text("Dante Teder", 238, -10, 220, 500, -.065)}"/></clipPath><g clip-path="url(#n)"><path fill="{base}" d="M-10 0h1220v{H}H-10z"/><g fill="none" stroke-linejoin="round">{"".join(strands)}</g></g></svg>'''
 
-STOPS = ["Systems engineering", "Product and money", "Technology at scale", "AI that does the work"]
+STOPS = ["Systems architecture", "Product and money", "Technology at scale", "AI that does the work"]
 
 def ruler(theme):
     """Hairlines under a bell that moves from one thing to the next."""
