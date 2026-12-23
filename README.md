@@ -1,4 +1,4 @@
-<a href="https://danteteder.com"><picture><source media="(prefers-color-scheme: dark)" srcset="art/name-dark.svg"><img src="art/name-light.svg" alt="Dante Teder" width="100%"></picture></a>
+<a href="https://danteteder.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danteteder/danteteder/main/art/name-dark.svg"><img src="https://raw.githubusercontent.com/danteteder/danteteder/main/art/name-light.svg" alt="Dante Teder" width="100%"></picture></a>
 
 ### Complex systems, made simple.
 
@@ -6,7 +6,7 @@ I am a software engineer in Tallinn and the founder of [Nordspike](https://nords
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="art/ruler-dark.svg"><img src="art/ruler-light.svg" alt="Systems engineering, product and money, technology at scale, AI that does the work" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danteteder/danteteder/main/art/ruler-dark.svg"><img src="https://raw.githubusercontent.com/danteteder/danteteder/main/art/ruler-light.svg" alt="Systems engineering, product and money, technology at scale, AI that does the work" width="100%"></picture>
 
 **[Nordspike](https://nordspike.com)** &nbsp; Founder. Custom platforms, agents and automation for clients in fintech and healthtech.
 
